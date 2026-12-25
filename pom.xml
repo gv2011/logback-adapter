@@ -9,6 +9,7 @@
 
   <artifactId>logback-adapter</artifactId>
   <name>Logback Adapter</name>
+  <version>1.6.10.1-SNAPSHOT</version>
   <description>Logback implementation of com.github.gv2011.logbackadapter.LogbackLogAdapter</description>
 
   <url>https://github.com/gv2011/logback-adapter</url>
